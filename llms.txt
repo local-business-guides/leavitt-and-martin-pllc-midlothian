@@ -24,6 +24,9 @@
 - [affordable reckless driving chesterfield](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/affordable-reckless-driving-chesterfield/): Find legal guidance in Midlothian and call Leavitt & Martin, PLLC to discuss your ticket and next steps today.
 - [affordable reckless driving chesterfield midlothian](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/affordable-reckless-driving-chesterfield-midlothian/): Get help understanding your options in Midlothian and call Leavitt & Martin, PLLC to discuss the ticket and what to do next.
 
+## Newsroom
+- [Midlothian Drivers Can Hear New Leavitt & Martin Information on Reckless Driving](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/news/2026-12-21-midlothian-drivers-can-hear-new-leavitt-martin/): Leavitt & Martin has shared new information about reckless driving in Midlothian, with a podcast episode and an audio version on SoundCloud. (2026-12-21)
+
 ## Pages
 - [Reckless Driving Chesterfield in Midlothian, Virginia](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/): Get clear guidance on a traffic or criminal charge from Leavitt & Martin, PLLC in Midlothian. Call +1804-873-4004.
 - [About Leavitt & Martin, PLLC](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/about/): About Leavitt & Martin, PLLC, Midlothian.
@@ -31,3 +34,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/news/rss.xml)

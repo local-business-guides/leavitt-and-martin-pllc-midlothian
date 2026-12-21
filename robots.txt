@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/sitemap.xml
+Sitemap: https://local-business-guides.github.io/leavitt-and-martin-pllc-midlothian/news-sitemap.xml
